@@ -1,69 +1,42 @@
+import Eyebrow from "./Eyebrow"
+
+const GROUPS = [
+  { label: "Languages", items: ["Python", "SQL", "Java", "C", "JavaScript", "HTML/CSS"] },
+  { label: "GenAI & AI", items: ["LLMs", "RAG", "Prompt Engineering", "AI Agents", "Embeddings", "Vector DBs"] },
+  { label: "Machine Learning", items: ["Scikit-learn", "TensorFlow", "Keras", "CNN", "RNN", "LSTM", "GRU"] },
+  { label: "Web Development", items: ["React", "Next.js", "Vue.js", "Flask", "FastAPI", "Streamlit"] },
+  { label: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
+  { label: "DevOps & MLOps", items: ["Git", "Docker", "CI/CD", "Kubernetes", "ML Pipelines"] },
+]
 
 export default function Skills() {
-  const Skill = ({ name }) => (
-    <span className="px-4 py-2 rounded-lg border border-sky-400 text-sky-400 text-sm">
-      {name}
-    </span>
-  )
-
   return (
-    <section id="skills" className="py-16 px-6 text-white fade-up">
+    <div id="skills" className="w-full flex justify-center">
+      <div className="w-full max-w-[1120px] px-6 py-16">
+        <Eyebrow num="04" label="Skills" />
+        <h2 className="font-display text-[30px] mb-8">What I've learnt.</h2>
 
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-3xl font-semibold text-sky-400 mb-8">
-          Skills
-        </h2>
-
-        <div className="space-y-8">
-
-          <div>
-            <h3 className="mb-3 text-slate-200">Programming</h3>
-            <div className="flex flex-wrap gap-3">
-              <Skill name="Python" />
-              <Skill name="SQL" />
-              <Skill name="JavaScript" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[18px]">
+          {GROUPS.map((g) => (
+            <div
+              key={g.label}
+              className="rounded-[18px] border border-[#E5E7EB] dark:border-[#1D2433] bg-gradient-to-b from-white to-[#F4F5F7] dark:from-[#121722] dark:to-[#0E1219] p-[22px]"
+            >
+              <div className="font-semibold text-sm mb-3.5 text-plum">{g.label}</div>
+              <div className="flex flex-wrap gap-2">
+                {g.items.map((item) => (
+                  <span
+                    key={item}
+                    className="px-3 py-1.5 rounded-full text-[13px] bg-[#F1F2F5] dark:bg-[#131822] border border-[#E2E4E9] dark:border-[#232A38] text-[#5B6472] dark:text-[#AEB6C4]"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
             </div>
-          </div>
-
-          <div>
-            <h3 className="mb-3 text-slate-200">Machine Learning</h3>
-            <div className="flex flex-wrap gap-3">
-              <Skill name="Linear Regression" />
-              <Skill name="Logistic Regression" />
-              <Skill name="Random Forest" />
-              <Skill name="AdaBoost" />
-              <Skill name="SVM" />
-              <Skill name="KNN" />
-              <Skill name="Naive Bayes" />
-            </div>
-          </div>
-
-          <div>
-            <h3 className="mb-3 text-slate-200">Deep Learning</h3>
-            <div className="flex flex-wrap gap-3">
-              <Skill name="CNN" />
-              <Skill name="RNN" />
-              <Skill name="LSTM" />
-              <Skill name="GRU" />
-              <Skill name="TensorFlow / Keras" />
-            </div>
-          </div>
-
-          <div>
-            <h3 className="mb-3 text-slate-200">Frameworks & Tools</h3>
-            <div className="flex flex-wrap gap-3">
-              <Skill name="Flask" />
-              <Skill name="SQLAlchemy" />
-              <Skill name="Scikit-learn" />
-              <Skill name="Streamlit" />
-              <Skill name="Git" />
-              <Skill name="Pandas" />
-              <Skill name="NumPy" />
-            </div>
-          </div>
-
+          ))}
         </div>
       </div>
-    </section>
+    </div>
   )
 }

@@ -1,101 +1,47 @@
-
 export default function Hero() {
-  const name = "Nishi Kasat"
-
   return (
-    <section
-      id="home"
-      className="pt-28 pb-20 px-6 text-white text-center"
-    >
-      <div className="max-w-3xl mx-auto">
+    <div id="home" className="relative w-full flex justify-center overflow-hidden">
+      <div className="absolute -top-[220px] left-1/2 -translate-x-1/2 w-[900px] max-w-[100vw] h-[620px] bg-[radial-gradient(ellipse_at_center,theme(colors.plum.DEFAULT)33,transparent_70%)] blur-[10px] pointer-events-none" />
 
-        {/* Profile Image */}
-        <div className="flex justify-center mb-6">
-          <img
-            src="/profile.jpeg"
-            alt="Nishi Kasat"
-            className="w-44 h-44 rounded-full object-cover border-4 border-sky-400 shadow-lg
-            hover:scale-105 hover:shadow-sky-400/50 transition-all duration-300"
-          />
+      <div className="relative z-10 w-full max-w-[1120px] px-6 pt-[72px] pb-12 flex flex-wrap gap-10">
+        <div className="flex-1 min-w-[320px] flex flex-col gap-6">
+          <div className="w-fit font-mono text-[13px] px-3 py-1.5 rounded-full bg-[#F1F2F5] dark:bg-[#131822] border border-[#E2E4E9] dark:border-[#232A38] text-[#5B6472] dark:text-[#AEB6C4]">
+            ● Open to ML / Full-Stack roles &amp; internships
+          </div>
+
+          <h1 className="font-display text-[44px] sm:text-[58px] leading-[1.08]">
+            Machine Learning &amp; Full-Stack Developer, building{" "}
+            <span className="text-plum">AI that ships.</span>
+          </h1>
+
+          <p className="text-lg max-w-[560px] leading-relaxed text-[#5B6472] dark:text-[#AEB6C4]">
+            I build end-to-end ML solutions and full-stack web apps - from CNNs for medical imaging to
+            retrieval-augmented LLM systems and production Flask/React applications. Currently a Data
+            Science &amp; Applications student at IIT Madras, Edge-AI intern, and co-founder of a software
+            development startup.
+          </p>
+
+          <div className="flex gap-4 flex-wrap mt-2">
+            <a
+              href="mailto:er.nishi.kasat@gmail.com"
+              className="inline-flex items-center gap-2 rounded-[10px] px-6 py-3 text-[15px] font-semibold bg-plum text-white hover:brightness-110 hover:-translate-y-px transition"
+            >
+              Get in touch →
+            </a>
+          </div>
         </div>
 
-        {/* Animated Name */}
-        <h1 className="text-4xl md:text-5xl font-heading font-bold mb-2 tracking-wide">
-          {name.split("").map((char, index) => (
-            <span
-              key={index}
-              className="animate-letter inline-block"
-              style={{ animationDelay: `${index * 0.08}s` }}
-            >
-              {char === " " ? "\u00A0" : char}
-            </span>
-          ))}
-        </h1>
-
-        {/* Role */}
-        <p className="text-sky-400 text-lg mb-4 font-medium">
-          Machine Learning & Full-Stack Developer
-        </p>
-
-        {/* Short Intro */}
-        <p className="text-slate-300 leading-relaxed mb-8">
-          I build intelligent systems and scalable web applications at the
-          intersection of AI and engineering, focusing on impactful and
-          user-centric solutions.
-        </p>
-
-        {/* Social Icons */}
-        <div className="flex justify-center gap-8 mt-4">
-
-          {/* GitHub */}
-          <a
-            href="https://github.com/nishi-kasat"
-            target="_blank"
-            rel="noreferrer"
-            className="text-sky-400 hover:text-white transition transform hover:scale-110"
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="w-7 h-7"
-            >
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-            </svg>
-          </a>
-
-          {/* LinkedIn */}
-          <a
-            href="https://linkedin.com/in/ernishikasat"
-            target="_blank"
-            rel="noreferrer"
-            className="text-sky-400 hover:text-white transition transform hover:scale-110"
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="w-7 h-7"
-            >
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-          </a>
-
+        <div className="flex-shrink-0 flex items-center justify-center min-w-[220px]">
+          <div className="relative">
+            <div className="absolute -inset-3 rounded-[28px] bg-plum/20 blur-xl" />
+            <img
+              src="/profile.jpeg"
+              alt="Nishi Kasat"
+              className="relative w-[260px] h-[260px] object-cover rounded-[24px] border border-black/10 dark:border-white/10 shadow-xl"
+            />
+          </div>
         </div>
-
       </div>
-    </section>
+    </div>
   )
 }

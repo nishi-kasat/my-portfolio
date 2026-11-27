@@ -1,23 +1,31 @@
+import { useEffect, useState } from "react"
 import Navbar from "./components/Navbar"
 import Hero from "./components/Hero"
 import About from "./components/About"
-import Education from "./components/Education"
-import Skills from "./components/Skills"
-import Projects from "./components/Projects"
 import Experience from "./components/Experience"
+import Projects from "./components/Projects"
+import Skills from "./components/Skills"
 import Contact from "./components/Contact"
 
 export default function App() {
-  return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+  const [dark, setDark] = useState(() => {
+    const stored = typeof window !== "undefined" && localStorage.getItem("theme")
+    return stored ? stored === "dark" : false
+  })
 
-      <Navbar />
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", dark)
+    localStorage.setItem("theme", dark ? "dark" : "light")
+  }, [dark])
+
+  return (
+    <div className="dot-grid min-h-screen bg-[#FAFAF9] text-[#15171C] dark:bg-[#0A0D13] dark:text-[#E7E9EE] transition-colors duration-200">
+      <Navbar dark={dark} toggleDark={() => setDark((d) => !d)} />
       <Hero />
       <About />
-      <Education />
-      <Skills />
-      <Projects />
       <Experience />
+      <Projects />
+      <Skills />
       <Contact />
     </div>
   )
