@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio website for Nishi Kasat, built with React, Vite and Tailwind CSS.
+Personal my-portfolio website for Nishi Kasat, built with React, Vite and Tailwind CSS.
 
 ## Technical Overview
 
