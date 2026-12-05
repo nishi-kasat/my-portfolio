@@ -156,8 +156,8 @@ export default function Projects() {
 
         <div className="flex flex-col gap-5 mb-7">
           {FEATURED.map((p) => (
-            <div key={p.title} className={`${cardClasses} p-8 flex flex-wrap gap-7`}>
-              <div className="flex-1 min-w-[360px]">
+            <div key={p.title} className={`${cardClasses} p-5 sm:p-8 flex flex-wrap gap-5 sm:gap-7`}>
+              <div className="w-full sm:flex-1 sm:min-w-[360px]">
                 <div className="flex items-center gap-3.5 mb-4">
                   <IconBadge>{p.icon}</IconBadge>
                   <span className="font-mono text-[11px] px-3 py-1.5 rounded-full bg-[#F1F2F5] dark:bg-[#131822] border border-[#E2E4E9] dark:border-[#232A38] text-[#5B6472] dark:text-[#AEB6C4]">
@@ -172,7 +172,7 @@ export default function Projects() {
                   View on GitHub →
                 </a>
               </div>
-              <div className="flex-1 min-w-[200px] flex flex-col gap-2.5 justify-center">
+              <div className="w-full sm:flex-1 sm:min-w-[200px] flex flex-col gap-2.5 justify-center">
                 {p.chips.map((c) => (
                   <div
                     key={c}

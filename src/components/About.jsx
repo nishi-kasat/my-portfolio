@@ -4,7 +4,7 @@ export default function About() {
   return (
     <div id="about" className="w-full flex justify-center">
       <div className="w-full max-w-[1120px] px-6 py-16 flex flex-wrap gap-12">
-        <div className="flex-1 min-w-[320px]">
+        <div className="w-full sm:flex-1 sm:min-w-[320px]">
           <Eyebrow num="01" label="About" />
           <h2 className="font-display text-[30px] mb-4 max-w-[420px]">Who I am.</h2>
           <p className="text-[15px] leading-[1.75] max-w-[460px] text-[#5B6472] dark:text-[#AEB6C4]">
@@ -17,7 +17,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="flex-1 min-w-[320px] flex flex-col gap-3.5">
+        <div className="w-full sm:flex-1 sm:min-w-[320px] flex flex-col gap-3.5">
           <div className="rounded-[18px] border border-[#E5E7EB] dark:border-[#1D2433] bg-gradient-to-b from-white to-[#F4F5F7] dark:from-[#121722] dark:to-[#0E1219] p-5 flex justify-between items-center gap-4">
             <div>
               <div className="font-semibold text-[15px]">IIT Madras</div>

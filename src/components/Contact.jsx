@@ -9,7 +9,7 @@ export default function Contact() {
       <div className="w-full max-w-[1120px] px-6 pt-14 pb-16">
         <Eyebrow num="05" label="Contact" />
 
-        <div className="rounded-[18px] border border-plum/35 bg-gradient-to-b from-white to-[#F4F5F7] dark:from-[#121722] dark:to-[#0E1219] p-11 flex flex-wrap justify-between items-center gap-6">
+        <div className="rounded-[18px] border border-plum/35 bg-gradient-to-b from-white to-[#F4F5F7] dark:from-[#121722] dark:to-[#0E1219] p-6 sm:p-11 flex flex-wrap justify-between items-center gap-6">
           <div>
             <h2 className="font-display text-[27px] mb-2.5">Where to reach me.</h2>
             <div className="text-sm text-[#5B6472] dark:text-[#AEB6C4]">

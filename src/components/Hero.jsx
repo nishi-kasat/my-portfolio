@@ -4,7 +4,7 @@ export default function Hero() {
       <div className="absolute -top-[220px] left-1/2 -translate-x-1/2 w-[900px] max-w-[100vw] h-[620px] bg-[radial-gradient(ellipse_at_center,theme(colors.plum.DEFAULT)33,transparent_70%)] blur-[10px] pointer-events-none" />
 
       <div className="relative z-10 w-full max-w-[1120px] px-6 pt-[72px] pb-12 flex flex-wrap gap-10">
-        <div className="flex-1 min-w-[320px] flex flex-col gap-6">
+        <div className="w-full sm:flex-1 sm:min-w-[320px] flex flex-col gap-6">
           <div className="w-fit font-mono text-[13px] px-3 py-1.5 rounded-full bg-[#F1F2F5] dark:bg-[#131822] border border-[#E2E4E9] dark:border-[#232A38] text-[#5B6472] dark:text-[#AEB6C4]">
             ● Open to ML / Full-Stack roles &amp; internships
           </div>
@@ -31,7 +31,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="flex-shrink-0 flex items-center justify-center min-w-[220px]">
+        <div className="flex-shrink-0 flex items-center justify-center w-full sm:w-auto sm:min-w-[220px]">
           <div className="relative">
             <div className="absolute -inset-3 rounded-[28px] bg-plum/20 blur-xl" />
             <img
